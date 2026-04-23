@@ -1,0 +1,41 @@
+{
+  "model_name": "Prophet",
+  "model_type": "prophet",
+  "saved_at": "2026-03-25 09:59:35",
+  "train_start": "2019-01-01",
+  "train_end": "2020-12-01",
+  "n_train": 24,
+  "preprocessing": {
+    "cap_hi": 80347831.125,
+    "cap_lo": 8869078.0,
+    "Q1": 23672411.75,
+    "Q3": 46342579.5,
+    "IQR": 22670167.75,
+    "d_order": 2,
+    "log_transform": true,
+    "winsorize": true
+  },
+  "performance_test": {
+    "ARIMA(1,2,0)": {
+      "MAE": 752639998,
+      "MAPE": 5237.7
+    },
+    "ETS (Holt (tendance add.))": {
+      "MAE": 24480685,
+      "MAPE": 156.22
+    },
+    "Prophet": {
+      "MAE": 18976161,
+      "MAPE": 113.29
+    }
+  },
+  "data_notes": {
+    "source": "SAISIE OD EMOMAR SARL",
+    "variable": "charges_totales",
+    "unit": "FCFA",
+    "frequency": "monthly",
+    "n_obs": 24,
+    "outliers": "Dec 2019 winsorisé (96M → 80M)",
+    "tests": "Mann-Kendall p=0.044 · Kruskal-Wallis p=0.84"
+  }
+}
